@@ -183,12 +183,6 @@ const topics = [
 
 const videos = [
   {
-    title: "Unwhole Women: Gender, Disability, and Unhaelu",
-    file: "./media/unwhole-women.mp4",    connects: "Final lecture - gender, disability, and unhaelu",
-    watchFor: ["unhaelu as un-wholeness", "gendered vulnerability", "hagiography as source type", "modern disability categories used carefully"],
-    examUse: "Start here for the final lecture. Use this for essays about bodies, gender, source categories, and why modern analytical terms must be tested against medieval vocabulary."
-  },
-  {
     title: "Reading Roman Law as Historical Evidence",
     file: "./media/linder-roman-law.mp4",    connects: "Lecture 6 - Linder and Roman imperial legislation",
     watchFor: ["Law as normative evidence", "legal category-making", "codices as later filters", "Jewish exclusion as a legal process"],
@@ -217,6 +211,12 @@ const videos = [
     file: "./media/midterm-video-position-paper.mp4",    connects: "Assignment skills that also help exam writing",
     watchFor: ["focused argument", "page references", "opposing view", "honest doubt", "AI as preparation"],
     examUse: "Use this as a writing-method video: it teaches the shape of an argument even though it was made for the midterm."
+  },
+  {
+    title: "Unwhole Women: Gender, Disability, and Unhaelu",
+    file: "./media/unwhole-women.mp4",    connects: "Final lecture - gender, disability, and unhaelu",
+    watchFor: ["unhaelu as un-wholeness", "gendered vulnerability", "hagiography as source type", "modern disability categories used carefully"],
+    examUse: "Use this for essays about bodies, gender, source categories, and why modern analytical terms must be tested against medieval vocabulary."
   }
 ];
 
