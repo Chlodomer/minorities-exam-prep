@@ -166,7 +166,7 @@ const topics = [
     reading: "Karen Bruce Wallace, Intersections of Gender and Disability",
     problem: "Modern disability categories open questions, but the medieval term unhaelu does not map neatly onto modern disability.",
     terms: ["unhaelu", "hal", "intersection", "hagiography", "gender", "strategic resource", "category problem"],
-    sources: ["Lectures/Lecture 09 - Gender, Disability, and Unhaelu in Early Medieval England.md"],
+    sources: ["Lectures/Lecture 09 - Gender, Disability, and Unhaelu in Early Medieval England.md", "Video: Unwhole Women and Unhaelu"],
     summary: [
       "Unhaelu means compromised wholeness, not simply disability, illness, or impairment.",
       "Gender and status change how unhaelu is experienced and represented.",
@@ -182,6 +182,12 @@ const topics = [
 ];
 
 const videos = [
+  {
+    title: "Unwhole Women: Gender, Disability, and Unhaelu",
+    file: "./media/unwhole-women.mp4",    connects: "Final lecture - gender, disability, and unhaelu",
+    watchFor: ["unhaelu as un-wholeness", "gendered vulnerability", "hagiography as source type", "modern disability categories used carefully"],
+    examUse: "Start here for the final lecture. Use this for essays about bodies, gender, source categories, and why modern analytical terms must be tested against medieval vocabulary."
+  },
   {
     title: "Reading Roman Law as Historical Evidence",
     file: "./media/linder-roman-law.mp4",    connects: "Lecture 6 - Linder and Roman imperial legislation",
